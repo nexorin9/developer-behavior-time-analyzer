@@ -45,3 +45,11 @@ developer-behavior-analyzer/
 ## 许可证
 
 MIT License
+
+---
+
+## 支持作者
+
+如果您觉得这个项目对您有帮助，欢迎打赏支持！
+
+![Buy Me a Coffee](buymeacoffee.png)
